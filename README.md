@@ -30,9 +30,9 @@ A modular computer vision and analytics system for ingesting live RTSP traffic v
 | **React + Vite Dashboard** | **Partially Completed (Build Verified)** | Implemented with `StatusHeader`, `SummaryCards`, `LiveStreamPlayer` (16:9 `hls.js`), and `EventsTable`; `npm.cmd run build` verified. Live browser rendering of the latest 16:9 player layout is ready for manual browser verification. |
 | **Separate CPU Prototype (`prototype-cpu/`)** | **Completed & Verified (Local Alternative)** | `YOLOv8n` ONNX CPU detection, `SORT` tracking, HSV heuristic color classification, line crossing, live RTSP + PostgreSQL insertion, and 7/7 unit tests verified. **Not NVIDIA DeepStream.** |
 | **NVIDIA DeepStream Pipeline** (`nvinfer`, SGIE color, `NvDCF`, `nvdsanalytics`) | **NOT IMPLEMENTED / NOT VERIFIED** | Blocked on this laptop by Windows 11 + NVIDIA GeForce MX110 incompatibility; requires a supported Linux NVIDIA GPU or Jetson host. |
-| **GitHub Repository** | **Partially Completed** | Local `.git` initialized and `.gitignore` configured to exclude `.env`, `.venv/`, `node_modules/`, `runs/`, model weights, and archives; **0 commits / not yet pushed**. |
+| **GitHub Repository** | **Completed & Verified** | Initial commit successfully pushed to the GitHub repository on the `main` branch. |
 
-**Untested items:** NVIDIA DeepStream execution, VLC Media Player RTSP playback (`rtsp://127.0.0.1:8554/traffic`), Windows `video-streaming/publish-video.ps1` end-to-end execution, and Git remote push.
+**Untested items:** NVIDIA DeepStream execution, VLC Media Player RTSP playback (`rtsp://127.0.0.1:8554/traffic`), and Windows `video-streaming/publish-video.ps1` end-to-end execution.
 
 ---
 
