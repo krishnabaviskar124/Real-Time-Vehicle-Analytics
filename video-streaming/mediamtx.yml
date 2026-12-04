@@ -1,0 +1,29 @@
+# MediaMTX configuration for Phase 1 local RTSP and HLS testing
+# Keep only the protocols required by the assignment enabled.
+
+logLevel: info
+logDestinations: [stdout]
+
+# RTSP server (used by FFmpeg publisher and downstream CV / VLC clients)
+rtsp: true
+rtspAddress: :8554
+
+# HLS server (useful for browser-based stream preview)
+hls: true
+hlsAddress: :8888
+
+# Disable unused protocols and management endpoints
+rtmp: false
+webrtc: false
+srt: false
+moq: false
+api: false
+metrics: false
+pprof: false
+
+# Allowed stream paths
+paths:
+  traffic:
+    source: publisher
+  traffic_annotated:
+    source: publisher

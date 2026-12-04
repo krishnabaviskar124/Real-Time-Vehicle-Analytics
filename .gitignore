@@ -1,0 +1,44 @@
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Local streaming binaries & test media
+video-streaming/mediamtx.exe
+video-streaming/mediamtx
+sample-videos/*.mp4
+sample-videos/*.avi
+sample-videos/*.mkv
+sample-videos/*.mov
+
+# Logs & temporary files
+*.log
+*.tmp
+
+# Environment secrets
+.env
+.env.local
+.env.*
+!.env.example
+
+# Future phases (Python / Backend / React Frontend)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+dist/
+build/
+
+# AI model weights and exported models
+prototype-cpu/models/*.onnx
+prototype-cpu/*.pt
+
+# Generated inference outputs
+runs/
+prototype-cpu/runs/
+
+# Downloaded archives
+video-streaming/*.tar.gz
